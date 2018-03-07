@@ -9,7 +9,7 @@ $ yarn add carnotite
 $ npm install carnotite --save-prod
 ```
 
-## Next step if you want to emit from your class.
+## Next step if you want to emit from your class. [Event emitter](https://github.com/azuwey/carnotite/wiki/Event-emitter)
 ```typescript
 import { EventDispatcher, IEventDispatcher } from 'carnotite';
 
@@ -26,7 +26,7 @@ export default class Button {
 }
 ```
 
-## Next step if you want to listen from your class.
+## Next step if you want to listen from your class. [Event listener](https://github.com/azuwey/carnotite/wiki/Event-Listener)
 ```typescript
 import { EventDispatcher, EventListener, IEventDispatcher } from 'carnotite';
 
